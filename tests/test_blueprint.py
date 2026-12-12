@@ -10,7 +10,7 @@ import pytest
 import yaml
 from homeassistant.core import Event, HomeAssistant
 from homeassistant.setup import async_setup_component
-from pytest_homeassistant_custom_component.common import (
+from pytest_homeassistant.common import (
     MockConfigEntry,
     async_capture_events,
     async_mock_service,
